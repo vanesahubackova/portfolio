@@ -1,0 +1,8 @@
+@media(min-width:760px){
+}
+
+#navbar{
+  position: fixed;
+  top:0;
+  width: 100%;
+}
